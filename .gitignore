@@ -1,0 +1,11 @@
+# Your own sessions and code stay on your machine
+state/*
+projects/*
+builds/*
+reviews/*
+!**/.gitkeep
+
+__pycache__/
+.DS_Store
+.claude/settings.local.json
+CLAUDE.local.md

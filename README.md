@@ -1,5 +1,6 @@
-# socratic-code-tutor
-A Socratic coding tutor for Claude Code. You guess, explain and break every line, and catch the mistakes it makes on purpose.
+<!-- Banner: save it as assets/banner.png, then delete this line and the closing arrow line.
+<p align="center"><img src="assets/banner.png" alt="Socratic Code Tutor"></p>
+-->
 
 # Socratic Code Tutor
 
@@ -69,15 +70,11 @@ You need [Claude Code](https://code.claude.com/docs/en/quickstart) (with a paid 
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A[Plan the program] --> B[Guess the line]
-    B --> C[See the real line]
-    C --> D[Answer a question]
-    D -->|Can't explain it| C
-    D -->|Line locked| B
-    D -->|Program finished| E[Review and quiz]
-```
+1. **Plan** what goes in, what comes out and the steps.
+2. **Guess** the next line.
+3. **See** the real line, with every symbol explained.
+4. **Answer** a question about it. If you can't, you stay on that line.
+5. **Repeat** until the program works.
 
 At the end you review a "colleague's" code, then get a project quiz to build on your own. It remembers what you know, what's weak and which mistakes you repeat, and brings them back in later sessions.
 
