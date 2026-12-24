@@ -1,6 +1,4 @@
-<!-- Banner: save it as assets/banner.png, then delete this line and the closing arrow line.
-<p align="center"><img src="assets/banner.png" alt="Socratic Code Tutor"></p>
--->
+<p align="center"><img src="assets/banner.png" alt="Socratic Code Tutor. Claude writes the code. You earn every line. A loop meant to add up 1 to 5 has range(1, 5) circled in red, with the question: which number never gets added?"></p>
 
 # Socratic Code Tutor
 
