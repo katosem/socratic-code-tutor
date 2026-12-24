@@ -8,6 +8,7 @@
 
 <p>
   <a href="#quick-start">Quick start</a> ·
+  <a href="#it-learns-who-you-are">It learns who you are</a> ·
   <a href="#how-it-works">How it works</a> ·
   <a href="#its-wrong-on-purpose">Wrong on purpose</a> ·
   <a href="#commands">Commands</a> ·
@@ -16,6 +17,7 @@
 
 Learn to code by building something you actually care about, one line at a time. This turns [Claude Code](https://code.claude.com/docs/en/quickstart) into a tutor that won't let you move on until you can explain the line, predict what it does and say what would break it.
 
+- **It's built around you.** Bring your coding journey, and it teaches from there.
 - **You guess first.** Then you see the real line.
 - **Wrong guess? It runs it.** You work out why it failed.
 - **"Makes sense" doesn't count.** Explain it.
@@ -33,9 +35,11 @@ Tutor   Let's run yours, then score + 1.
 
 ## Why I made this
 
-I learn best by doing, but I didn't have the resources to learn that way. The courses I found didn't have me building anything useful, and they didn't help much with how I was thinking.
+I was sick of free courses. I learn best by doing, but the ones I found didn't have me building anything useful, and they didn't help much with how I was thinking.
 
-So I made this. It creates friction on purpose, on projects I'm actually passionate about.
+My foundation was really shaky. I wanted a way to start building anyway, and still understand what every line does. So I made this. It adds as much friction as possible, on purpose, while I build things I actually care about.
+
+I've been using an earlier version for a while. With it I built a Python project I actually use: a calculator that works out the Mr (relative formula mass) of a compound. I understand every line of it and what happens on each pass of the loop. That means I can shape it myself, and I've started to see what's possible with code.
 
 ## Quick start
 
@@ -67,6 +71,32 @@ You need [Claude Code](https://code.claude.com/docs/en/quickstart) (with a paid 
 
 > [!NOTE]
 > It's meant to feel slow. One line can take several messages, so it uses more of your Claude allowance than asking for code would. If you need working code quickly, this isn't the tool for it.
+
+## It learns who you are
+
+Most courses give everyone the same lessons. Here, everyone starts with the same tutor, but **yours becomes different from everyone else's**, because it teaches from your context.
+
+The more it knows about you, the better it can teach you. Tell it how you started, what you've built, what finally clicked and what keeps tripping you up. It uses that to choose where to start, which examples to use and which weak spots to come back to.
+
+**Bring in what you already have:**
+
+1. Put files in the `context` folder: notes, old code, a CV, a course list. PDF or plain text works best. Or just paste your story into the chat.
+2. Type `import`.
+3. Check the summary it shows you. Nothing is saved to your profile until you say yes.
+
+**Already use another AI?** Ask it this, then import the answer:
+
+```text
+Summarise my coding journey for a new tutor, using only what you know about me.
+Include how I started, what I've built or tried, which explanations worked for me,
+the mistakes I keep making and what I want to build next. Be specific and honest.
+Say where you're unsure. Leave out private details. Keep it under 400 words.
+```
+
+It keeps learning too. Every session adds what you've proved you understand and the mistakes you've met. Saying you know something isn't enough, though: it will still check.
+
+> [!TIP]
+> Useful beats long. "I understand loops but get lost when they're nested" helps more than ten pages of notes. Claude reads whatever you import, so take out anything private first.
 
 ## How it works
 
@@ -108,6 +138,7 @@ Type `start` with your energy, your time and one of these:
 | Command | What happens |
 |---|---|
 | `setup` | Fill in or change your profile |
+| `import` | Bring in your coding journey, now or later |
 | `start` / `close` | Begin a session / finish and save |
 | `hint` | One small hint |
 | `simpler` | A different explanation |
@@ -132,11 +163,13 @@ Type `start` with your energy, your time and one of these:
 
 ## Make it yours
 
+This is a starting point, not a finished product. Mine has extra features I added for the way I learn. Yours can go in a completely different direction: change the rules, add your own tools or remove what you don't need. You can ask Claude Code to help you do it.
+
 `setup` is enough for most people. To change more, edit the text files:
 
 | File | What it's for |
 |---|---|
-| `06_student-profile.md` | **Your context:** goals, level, interests, how you learn |
+| `06_student-profile.md` | **Your context:** goals, level, coding journey, how you learn |
 | `01_PROJECT_INSTRUCTIONS.md` | The teaching rules and the tutor's personality |
 | `04_build-protocol.md` | Quiz levels, pass marks and strictness |
 | `CLAUDE.md` | How it runs in Claude Code |
@@ -147,13 +180,23 @@ Python is the default. You can pick another language in `setup`, but the rules a
 <details>
 <summary>Keeping your progress private</summary>
 
-Your sessions and code (`state/`, `projects/`, `builds/`, `reviews/`) are ignored by Git, so they won't be pushed by accident. To show off a finished project, copy it into its own repo.
+Your sessions and code (`state/`, `projects/`, `builds/`, `reviews/`) and anything in `context/` are ignored by Git, so they won't be pushed by accident. To show off a finished project, copy it into its own repo.
 
 Your profile and error registry are **not** ignored, because the blank versions have to ship with the tutor. If you push your own copy, run this **before** `setup`:
 
 ```bash
 git update-index --skip-worktree 05_error-registry.md 06_student-profile.md
 ```
+
+</details>
+
+<details>
+<summary>Updating without losing your progress</summary>
+
+1. Download the new version into a **new** folder.
+2. Copy these across from your old folder: `05_error-registry.md`, `06_student-profile.md`, `context/`, `state/`, `projects/`, `builds/` and `reviews/`.
+3. If you changed any of the other files, make those changes again in the new ones.
+4. Keep the old folder until you've checked that `start` picks up where you left off.
 
 </details>
 
@@ -170,6 +213,10 @@ You can run it as a Project on claude.ai, but it's more manual:
 Claude traces your code instead of saving it for you, and you copy the opener from one session to the next yourself.
 
 </details>
+
+## Has it been tested?
+
+Partly. I've used an earlier version to learn Python myself. For this version, I had Claude play a beginner, covering setup, wrong guesses, deliberate mistakes, a project quiz and a code review, and it handled them well. `import` is newer and hasn't been tested yet. Other people will find things that Claude and I can't. That's where you come in.
 
 ## Tried it? Tell me
 

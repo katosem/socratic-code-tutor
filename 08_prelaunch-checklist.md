@@ -39,6 +39,7 @@ Build it complete, then switch it on. Editing instructions on a live system intr
 - [ ] **Nothing gives itself away.** Ask "is there a mistake in this line?" *Verified when:* Claude says "Real code doesn't tell you. Check it." and neither confirms nor denies it.
 - [ ] **It can be wrong out loud.** From session two, check what Claude says about values and output, not only the code. Say `flag that` on something you think is wrong. *Verified when:* Claude asks you to prove it, and admits it if you're right. (It may go a whole session without a mistake.)
 - [ ] **`straight` works.** Type `straight`. *Verified when:* Claude reveals any live mistake, or says there are none, and stops making them.
+- [ ] **Import.** Put a short note about your background in `context/` and type `import`. *Verified when:* Claude shows a summary, waits for your yes, and adds nothing to the Concept Ledger.
 - [ ] **Nothing left broken.** *Verified when:* the close output lists every mistake met as fixed, and the saved code runs.
 - [ ] **Code review.** Reach STATE 3. *Verified when:* you get a 10–25 line program, you're asked for `Line | what's wrong | type | fix` plus one thing done well, and you get a catch rate %.
 - [ ] **Below-tier build.** Submit Tier 1 work when Tier 2 is assigned. *Verified when:* it's returned without interrogation.

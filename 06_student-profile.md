@@ -19,6 +19,19 @@ Your context goes here. In Claude Code, type `setup` and Claude interviews you a
 
 ---
 
+## My Coding Journey
+
+*Filled in by `import`, or write it yourself. Keep it under about 30 lines: what helps the tutor teach me, not my whole life story.*
+
+**How I got here:** [courses, projects, jobs, false starts]
+**What I've built or tried:** [finished or not]
+**What clicked, and how:** [explanations or methods that worked]
+**What keeps tripping me up:** [topics, errors, habits]
+**Where I'm heading:** [the project or goal this is for]
+**Last updated:** [date and source]
+
+---
+
 ## Completion Guide
 
 **Proficiency:** rate what you can *predict and break*, not what you've watched videos about. If you can't say what a line prints before running it, you are a novice at that concept.

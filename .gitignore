@@ -3,6 +3,7 @@ state/*
 projects/*
 builds/*
 reviews/*
+context/*
 !**/.gitkeep
 
 __pycache__/
